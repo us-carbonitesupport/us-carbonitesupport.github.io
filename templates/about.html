@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbonite: Cloud Backup, Data Protection, and Account Services</title>
+
+    <meta name="description"
+          content="Discover Carbonite's cloud backup solutions, data protection features, account services, file recovery options, and software designed to safeguard important data.">
+<meta name="keywords" content="About Carbonite, Carbonite Overview, Carbonite Cloud Backup, Carbonite Data Protection, Carbonite Backup Services, Carbonite Software, Carbonite Features, Carbonite File Recovery, Carbonite Account Services, Carbonite Backup Solutions">
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="/">
+                <span class="brand-icon">
+                    <i class="bi bi-cloud-check-fill"></i>
+                </span>
+                Carbonite
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/blog">Blog</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/support">Support</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link login-nav" href="/login">
+                            Login
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+<section class="about-home-section" id="about">
+    <div class="container" style="margin-top: 80px;" >
+
+        <div class="about-home-grid">
+
+            <div class="about-home-image">
+                <img
+                    src="{{ url_for('static', filename='img/c.png') }}"
+                    alt="Carbonite cloud backup support">
+            </div>
+
+            <div class="about-home-content">
+                <span class="section-label">ABOUT OUR HELP CENTER</span>
+
+                <h2>Helping You Understand Cloud Backup</h2>
+
+                <p>
+                    Welcome to our Carbonite-inspired Help Center.
+                    Our goal is to provide easy-to-understand information
+                    about cloud backup, data storage, recovery and
+                    digital protection.
+                </p>
+
+                <p>
+                    Explore helpful guides, technical information
+                    and useful resources to understand common
+                    technology topics.
+                </p>
+
+                <button type="button"
+                        class="btn-3dd"
+                        id="readMoreBtn"
+                        aria-expanded="false"
+                        aria-controls="aboutMoreContent">
+                    Read More <span>➜</span>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- EXTRA CONTENT: HIDDEN INITIALLY -->
+
+        <div class="about-more-content" id="aboutMoreContent" hidden>
+
+            <div class="about-more-heading">
+                <span class="section-label">DISCOVER MORE</span>
+                <h2>About Carbonite Support</h2>
+                <p>
+                    Learn more about cloud backup, file recovery,
+                    account assistance and digital data protection.
+                </p>
+            </div>
+
+            <div class="about-more-grid">
+
+                <div class="about-more-text">
+                    <h3>Making Cloud Backup Simple and Understandable</h3>
+
+                    <p>
+                        Cloud backup plays an important role in protecting
+                        digital information. It helps users maintain copies
+                        of important documents, photographs and other files
+                        in online storage.
+                    </p>
+
+                    <p>
+                        Our Carbonite-inspired Help Center provides
+                        educational resources to help visitors understand
+                        backup processes, account features, file recovery
+                        and common software problems.
+                    </p>
+
+                    <h3>Explore Helpful Technical Information</h3>
+
+                    <p>
+                        Whether you are learning about backup settings,
+                        understanding recovery options or exploring
+                        troubleshooting methods, our guides are designed
+                        to explain technical topics in simple language.
+                    </p>
+
+                    <p>
+                        We aim to make information easier to follow
+                        so visitors can understand their options
+                        and make informed decisions about their
+                        digital data.
+                    </p>
+                </div>
+
+                <div class="about-more-image">
+                    <img
+                        src="{{ url_for('static', filename='img/c3.PNG') }}"
+                        alt="Cloud storage, file backup and digital protection illustration">
+                </div>
+
+            </div>
+
+            <div class="about-feature-grid">
+
+                <div class="about-feature-card">
+                    <span>☁</span>
+                    <h3>Cloud Backup</h3>
+                    <p>Understand online backup and data storage processes.</p>
+                </div>
+
+                <div class="about-feature-card">
+                    <span>↻</span>
+                    <h3>File Recovery</h3>
+                    <p>Explore information about recovering backed-up files.</p>
+                </div>
+
+                <div class="about-feature-card">
+                    <span>♙</span>
+                    <h3>Account Assistance</h3>
+                    <p>Learn about account access and settings.</p>
+                </div>
+
+                <div class="about-feature-card">
+                    <span>⚙</span>
+                    <h3>Troubleshooting</h3>
+                    <p>Understand common backup and application issues.</p>
+                </div>
+
+            </div>
+
+            <div class="about-more-bottom">
+                <h3>Our Commitment to Helpful Information</h3>
+                <p>
+                    We focus on clear explanations, useful educational
+                    resources and straightforward technical guidance
+                    to make cloud technology easier to understand.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+  <!-- Footer -->
+
+    <footer class="footer-section">
+
+        <div class="container">
+
+            <div class="row gy-4">
+
+                <div class="col-lg-5">
+
+                    <h3 class="footer-brand">
+                        <i class="bi bi-cloud-check-fill"></i>
+                        Carbonite
+                    </h3>
+
+                    <p>
+                        Explore cloud backup, data protection
+                        and digital security information
+                        through our independent help center.
+                    </p>
+
+                </div>
+
+                <div class="col-lg-2 col-md-4">
+
+                    <h5>Explore</h5>
+
+                    <a href="/">Home</a>
+                    <a href="/about">About</a>
+                    <a href="/service">Service</a>
+
+                </div>
+
+                <div class="col-lg-2 col-md-4">
+
+                    <h5>Account</h5>
+
+                    <a href="/login">Login</a>
+                    <a href="/support">Support</a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4">
+
+                    <h5>Legal</h5>
+
+                    <a href="/terms">Terms & Conditions</a>
+                    <a href="/privacy">Privacy Policy</a>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Carbonite Help Center.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const readMoreBtn = document.getElementById("readMoreBtn");
+    const moreContent = document.getElementById("aboutMoreContent");
+
+    readMoreBtn.addEventListener("click", function () {
+
+        const isExpanded =
+            readMoreBtn.getAttribute("aria-expanded") === "true";
+
+        moreContent.hidden = isExpanded;
+
+        readMoreBtn.setAttribute(
+            "aria-expanded",
+            String(!isExpanded)
+        );
+
+        readMoreBtn.innerHTML = isExpanded
+            ? 'Read More <span>➜</span>'
+            : 'Read Less <span>↑</span>';
+
+        if (!isExpanded) {
+            setTimeout(function () {
+                moreContent.scrollIntoView({
+                    behavior: "smooth",
+                    block: "nearest"
+                });
+            }, 100);
+        }
+
+    });
+
+});
+</script>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

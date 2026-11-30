@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carbonite Customer Support: Account, Login, and Technical Assistance</title>
+
+    <meta name="description"content=" Get assistance with Carbonite customer support for account access, login errors, password recovery, software installation, and backup troubleshooting.">
+<meta name="keywords" content="Carbonite Customer Support, Carbonite Customer Assistance, Carbonite Support Services, Carbonite Technical Help, Carbonite Account Assistance, Carbonite Login Support, Carbonite Backup Help, Carbonite Password Assistance, Carbonite Software Support, Carbonite Customer Care">
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="/">
+                <span class="brand-icon">
+                    <i class="bi bi-cloud-check-fill"></i>
+                </span>
+                Carbonite
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ser">Service</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="/blog">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/support">Support</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link login-nav" href="/login">
+                            Login
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+<section class="hero-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <span class="hero-label">
+                    <i class="bi bi-shield-check"></i>
+                    CLOUD BACKUP & DATA PROTECTION
+                </span>
+
+                <h1>
+                    Carbonite Customer Support 
+                    and  <span>Technical Assistance.</span>
+                </h1>
+
+                <p>
+                    Discover helpful information about cloud
+                    backup, data recovery, storage and digital
+                    protection solutions.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="/service" class="btn btn-primary-custom">
+                        Explore Services
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                    <a href="https://getchatsupport.live/" class="btn btn-outline-custom">
+                        Get Support
+                    </a>
+
+                </div>
+
+                <div class="hero-features">
+
+                    <span>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Backup Information
+                    </span>
+
+                    <span>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Data Protection
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="hero-image">
+
+                    <div class="cloud-main">
+                        <i class="bi bi-cloud-arrow-up-fill"></i>
+                    </div>
+
+                    <div class="floating-card card-one">
+                        <i class="bi bi-shield-lock-fill"></i>
+                        <span>Data Protection</span>
+                    </div>
+
+                    <div class="floating-card card-two">
+                        <i class="bi bi-database-check"></i>
+                        <span>Backup Solutions</span>
+                    </div>
+
+                    <div class="floating-circle"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Services Preview -->
+
+<section class="section-padding">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+
+            <span>WHAT WE COVER</span>
+
+            <h2>Explore Our Solutions</h2>
+
+            <p>
+                Find information about essential data
+                protection and cloud backup topics.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-cloud-arrow-up"></i>
+                    </div>
+
+                    <h4>Cloud Backup</h4>
+
+                    <p>
+                        Learn about cloud backup concepts,
+                        storage and backup management.
+                    </p>
+
+                    <a href="/service">Explore More →</a>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+
+                    <h4>Data Protection</h4>
+
+                    <p>
+                        Understand data security,
+                        protection and recovery solutions.
+                    </p>
+
+                    <a href="/service">Explore More →</a>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-headset"></i>
+                    </div>
+
+                    <h4>Technical Support</h4>
+
+                    <p>
+                        Find helpful information about
+                        common technical questions.
+                    </p>
+
+                    <a href="/support">Explore More →</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about-home-section" id="about">
+    <div class="container">
+        <div class="about-home-grid">
+
+            <div class="about-home-image">
+                <img
+    src="{{ url_for('static', filename='img/c.png') }}"
+    alt="Carbonite Support - Cloud Backup and Data Protection">
+            </div>
+
+            <div class="about-home-content">
+                <span class="section-label">ABOUT OUR HELP CENTER</span>
+
+                <h2>Helping You Understand Cloud Backup</h2>
+
+                <p>
+                    Welcome to our Carbonite-inspired Help Center.
+                    Our goal is to provide easy-to-understand
+                    information about cloud backup, data storage,
+                    recovery and digital protection.
+                </p>
+
+                <p>
+                    Explore helpful guides, technical information
+                    and useful resources to understand common
+                    technology topics.
+                </p>
+
+                <a href="{{ url_for('about') }}" class="btn-3dd">
+                    About Us <span>➜</span>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="page-banner" id="ser">
+    <div class="container text-center">
+        <span>OUR SERVICES</span>
+        <h1>Explore Digital Protection Solutions</h1>
+        <p>Learn about cloud storage, backup and data recovery.</p>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-cloud-upload"></i>
+                    </div>
+                    <h4>Cloud Backup</h4>
+                    <p>
+                        Explore information about cloud backup
+                        and digital file protection.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-arrow-counterclockwise"></i>
+                    </div>
+                    <h4>Data Recovery</h4>
+                    <p>
+                        Understand data recovery concepts
+                        and file restoration options.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-shield-lock"></i>
+                    </div>
+                    <h4>Data Security</h4>
+                    <p>
+                        Learn about data security,
+                        privacy and protection practices.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-pc-display"></i>
+                    </div>
+                    <h4>Desktop Backup</h4>
+                    <p>
+                        Explore desktop backup information
+                        and computer data management.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-folder-check"></i>
+                    </div>
+                    <h4>File Management</h4>
+                    <p>
+                        Learn about file storage,
+                        organization and backup management.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-headset"></i>
+                    </div>
+                    <h4>Support Information</h4>
+                    <p>
+                        Find helpful guidance for
+                        common technical questions.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<section class="reviews-section" id="reviews">
+
+    <div class="reviews-heading">
+        <span class="section-label">CUSTOMER FEEDBACK</span>
+        <h2>What Visitors Say About Us</h2>
+        <p>Explore feedback about our helpful guides and resources.</p>
+    </div>
+
+    <div class="review-marquee">
+        <div class="review-track" id="reviewTrack">
+
+            <!-- Review 1 -->
+            <div class="review-card">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200" alt="Visitor">
+                <div class="review-stars">★★★★★</div>
+                <h3>Helpful Guides</h3>
+                <p>The backup guides are easy to understand and helpful.</p>
+                <h4>Alex Morgan</h4>
+                <span>Website Visitor</span>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-card">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200" alt="Visitor">
+                <div class="review-stars">★★★★★</div>
+                <h3>Easy Navigation</h3>
+                <p>I found the information I needed without difficulty.</p>
+                <h4>Sarah Williams</h4>
+                <span>Website Visitor</span>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="review-card">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200" alt="Visitor">
+                <div class="review-stars">★★★★★</div>
+                <h3>Useful Resources</h3>
+                <p>The website explains common technology topics clearly.</p>
+                <h4>Daniel Smith</h4>
+                <span>Website Visitor</span>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="review-card">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200" alt="Visitor">
+                <div class="review-stars">★★★★★</div>
+                <h3>Clear Information</h3>
+                <p>The articles make backup topics easier to understand.</p>
+                <h4>Emily Johnson</h4>
+                <span>Website Visitor</span>
+            </div>
+
+            <!-- Review 5 -->
+            <div class="review-card">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200" alt="Visitor">
+                <div class="review-stars">★★★★★</div>
+                <h3>Great Experience</h3>
+                <p>The layout is organized and easy to explore.</p>
+                <h4>Michael Brown</h4>
+                <span>Website Visitor</span>
+            </div>
+
+            <!-- Review 6 -->
+            <div class="review-card">
+                <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?w=200" alt="Visitor">
+                <div class="review-stars">★★★★★</div>
+                <h3>Simple Instructions</h3>
+                <p>The step-by-step information is straightforward.</p>
+                <h4>James Wilson</h4>
+                <span>Website Visitor</span>
+            </div>
+
+            <!-- Review 7 -->
+            <div class="review-card">
+                <img src="https://images.unsplash.com/photo-1548142813-c348350df52b?w=200" alt="Visitor">
+                <div class="review-stars">★★★★★</div>
+                <h3>Helpful Content</h3>
+                <p>I like how the website organizes its articles.</p>
+                <h4>Olivia Davis</h4>
+                <span>Website Visitor</span>
+            </div>
+
+            <!-- Review 8 -->
+            <div class="review-card">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=200" alt="Visitor">
+                <div class="review-stars">★★★★★</div>
+                <h3>Clean Design</h3>
+                <p>The design makes browsing comfortable.</p>
+                <h4>Jessica Taylor</h4>
+                <span>Website Visitor</span>
+            </div>
+
+            <!-- Review 9 -->
+            <div class="review-card">
+                <img src="https://images.unsplash.com/photo-1504593811423-6dd665756598?w=200" alt="Visitor">
+                <div class="review-stars">★★★★★</div>
+                <h3>Good Resources</h3>
+                <p>The content helps explain common backup questions.</p>
+                <h4>Ryan Anderson</h4>
+                <span>Website Visitor</span>
+            </div>
+
+            <!-- Review 10 -->
+            <div class="review-card">
+                <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=200" alt="Visitor">
+                <div class="review-stars">★★★★★</div>
+                <h3>Easy to Explore</h3>
+                <p>Finding relevant information feels simple.</p>
+                <h4>Emma Thomas</h4>
+                <span>Website Visitor</span>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<section class="faq-section">
+    <div class="faq-container">
+
+        <div class="faq-heading">
+            <span class="faq-subtitle">Carbonite Backup</span>
+            <h2>Frequently Asked Questions</h2>
+            <p>Find answers to common questions about Carbonite backup,
+                account access, file recovery, and troubleshooting.</p>
+        </div>
+
+        <div class="faq-list">
+
+            <details class="faq-item">
+                <summary>What is Carbonite and how does it work?</summary>
+                <div class="faq-answer">
+                    <p>Carbonite is a cloud backup service that helps protect
+                    important files by storing copies online. It allows users
+                    to recover backed-up data when needed.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>How can I access my Carbonite account?</summary>
+                <div class="faq-answer">
+                    <p>You can access your Carbonite account through its
+                    official account sign-in page. Enter your registered
+                    login credentials to view your account information.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>How do I restore files from Carbonite?</summary>
+                <div class="faq-answer">
+                    <p>Open your Carbonite backup application, locate the
+                    files you want to recover, select the restore option,
+                    and follow the on-screen instructions.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Why is my Carbonite backup not working?</summary>
+                <div class="faq-answer">
+                    <p>Backup problems may occur because of internet
+                    connectivity, insufficient storage, application errors,
+                    or outdated software. Check your connection and
+                    restart the backup application.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>How can I update Carbonite software?</summary>
+                <div class="faq-answer">
+                    <p>Check your Carbonite application for available
+                    updates. Follow the update instructions to install
+                    the latest supported version.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>What should I do if Carbonite is not syncing?</summary>
+                <div class="faq-answer">
+                    <p>Check your internet connection, verify that the
+                    backup application is running, and review its backup
+                    status for any errors or pending tasks.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I recover accidentally deleted files?</summary>
+                <div class="faq-answer">
+                    <p>If the deleted files were successfully backed up
+                    before deletion, you may be able to restore them
+                    using the available Carbonite recovery options.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>How can I get help with Carbonite problems?</summary>
+                <div class="faq-answer">
+                    <p>You can review troubleshooting guides, account
+                    assistance articles, backup instructions, and
+                    recovery information in the Carbonite Help Center.</p>
+                </div>
+            </details>
+
+        </div>
+    </div>
+</section>
+<!-- CTA Section -->
+
+<section class="cta-section">
+
+    <div class="container text-center">
+
+        <h2>Need Help Finding Information?</h2>
+
+        <p>
+            Visit our support page to explore helpful resources.
+        </p>
+
+        <a href="/support" class="btn btn-light btn-lg">
+            Visit Support
+        </a>
+
+    </div>
+
+</section>
+
+  <!-- Footer -->
+
+    <footer class="footer-section">
+
+        <div class="container">
+
+            <div class="row gy-4">
+
+                <div class="col-lg-5">
+
+                    <h3 class="footer-brand">
+                        <i class="bi bi-cloud-check-fill"></i>
+                        Carbonite
+                    </h3>
+
+                    <p>
+                        Explore cloud backup, data protection
+                        and digital security information
+                        through our independent help center.
+                    </p>
+
+                </div>
+
+                <div class="col-lg-2 col-md-4">
+
+                    <h5>Explore</h5>
+
+                    <a href="/">Home</a>
+                    <a href="/about">About</a>
+                    <a href="/service">Service</a>
+
+                </div>
+
+                <div class="col-lg-2 col-md-4">
+
+                    <h5>Account</h5>
+
+                    <a href="/login">Login</a>
+                    <a href="/support">Support</a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4">
+
+                    <h5>Legal</h5>
+
+                    <a href="/terms">Terms & Conditions</a>
+                    <a href="/privacy">Privacy Policy</a>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Carbonite Help Center.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

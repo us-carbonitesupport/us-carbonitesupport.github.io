@@ -1,0 +1,21 @@
+carbonite/
+│
+├── app.py
+├── requirements.txt
+│
+├── templates/
+│   ├── base.html
+│   ├── home.html
+│   ├── about.html
+│   ├── service.html
+│   ├── login.html
+│   ├── support.html
+│   ├── terms.html
+│   └── privacy.html
+│
+└── static/
+    ├── css/
+    │   └── style.css
+    ├── js/
+    │   └── script.js
+    └── images/
